@@ -46,3 +46,24 @@ Amazon SNS: Es un servicio de mensajeria que permite enviar notificaciones y men
 AWS S3: Es un servicio de almacenamiento en la nube altamente escalable y se utiliza ampliamente para almacenar y recuperar datos en la nube. Permite hospedar páginas web estáticas o cualquier otro recurso que se quiera almacenar.
 
 AWS RDS: Es un servicio de bases de datos relacionales y simplifica la configuración, operación y escalabilidad de las mismas en la nube. 
+
+# Ambientes de ejecución
+
+## Desarrollo
+Se utilizarán funciones Lambda desplegadas en AWS para realizar el testing de las funcionalidades nuevas. La base de datos será de tipo mock.
+
+<img width="823" alt="image" src="https://github.com/dsvivasss/ProyectoFinal/assets/98785714/e17c390d-4099-41d0-867d-14798a62cbd0">
+
+## Calidad
+Se aplicarán pipelines de Continuous Delivery. Se hará uso de una base de datos desplegada. Se hará uso de funciones Lambda deplegadas en AWS.
+
+<img width="823" alt="image" src="https://github.com/dsvivasss/ProyectoFinal/assets/98785714/24a8ee22-be6a-4ae5-a9a0-f7ae8d1c1fce">
+
+## Producción
+Se aplicarán pipelines de Continuous Deployment. Los recursos serán iguales a los de calidad.
+
+<img width="823" alt="image" src="https://github.com/dsvivasss/ProyectoFinal/assets/98785714/b7fde2ed-5ed3-43c0-93cc-2115df361425">
+
+
+
+
