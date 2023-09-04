@@ -3,21 +3,21 @@
 [Formato velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/m_olaya11_uniandes_edu_co/Eez7gnTzUwtClW_tGQyt5RsBqx5-Gm7tYAek_XgQ8iMZHg?e=YlDueN)
 <img width="819" alt="image" src="https://github.com/dsvivasss/ProyectoFinal/assets/98785714/b48e0385-c42e-4912-88bf-b3da2d18a767">
 
-#Definición de Frameworks y ambientes
+# Definición de Frameworks y ambientes
 
-##Web 
+## Web 
 
 Next.js: Next.js es un framework de desarrollo web de código abierto para crear aplicaciones web modernas en React. Permite una fácil implementación funcionalidades dado a sus características avanzadas de enrutamiento, renderizado desde el servidor, generación de página estáticas y mejoras de rendimiento. 
 
-##Móvil 
+## Móvil 
 
 React Native: Permite crear aplicaciones móviles multi plataforma por medio del lenguaje de programación JavaScript y React. De esta manera, se pueden construir aplicaciones nativas para iOS y Android con una misma base de código logrando mejorar el tiempo de implementación de nuevas funcionalidades para ambos sistemas operativos.  
 
-##Internacionalización 
+## Internacionalización 
 
 React-i18next: Dado que el ecosistema en Next.js y React Native es el mismo de React, por medio de esta librería se definen archivos de traducción en múltiples idiomas facilitando la internacionalización de la aplicación. 
 
-##Pruebas 
+## Pruebas 
 
 Jest: Es un framework de pruebas y está diseñado principalmente para realizar pruebas unitarias en aplicaciones JavaScript, incluyendo aplicaciones web, aplicaciones móviles y código en el lado del servidor. 
 
@@ -25,11 +25,11 @@ Cypress: Es un framework de pruebas E2E utilizado en el desarrollo de aplicacion
 
 Detox: Es una biblioteca de pruebas E2E diseñada para realizar pruebas en aplicaciones móviles escritas en React Native. Permite verificar el comportamiento de una aplicación móvil en un entorno lo más cercano posible a una experiencia de usuario real, al simular interacciones de usuario en dispositivos virtuales o físicos. 
 
-##Backend 
+## Backend 
 
 Express.js: Es un framework de código abierto para Node.js creado para simplificar la construcción de aplicaciones en Node.js. Proporciona una capa de abstracción facilitando la construcción y configuración de rutas, middleware y gestión de solicitudes y respuestas HTTP. 
 
-##Cloud 
+## Cloud 
 
 AWS: Es una plataforma de servicios en la nube ofrecida por Amazon. Proporciona una amplia gama de servicios de infraestructura y servicios de aplicación que permiten a las organizaciones construir y ejecutar aplicaciones y servicios en la nube. 
 
